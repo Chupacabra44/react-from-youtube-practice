@@ -1,9 +1,9 @@
-import MyComponent from "./MyComponent";
+import ToDoList from "./ToDoList";
 
 const App = () => {
   return (
     <div>
-      <MyComponent />
+      <ToDoList />
     </div>
   );
 };
