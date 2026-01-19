@@ -1,35 +1,30 @@
 import { useState } from "react";
 
 const MyComponent = () => {
-  const [car, setCar] = useState({
-    year: 2024,
-    make: "Ford",
-    model: "Mustang",
-  });
+  const [foods, setFoods] = useState(["Apple", "Orange", "Banana"]);
 
-  const handleYearChange = (event) => {
-    setCar((car) => ({ ...car, year: event.target.value }));
+  const handleAddFood = (event) => {
+    const newFood = document.getElementById("foodInput").value;
+    document.getElementById("foodInput").value = "";
+    setFoods((f) => [...f, newFood]);
   };
 
-  const handleMakeChange = (event) => {
-    setCar((car) => ({ ...car, make: event.target.value }));
-  };
-
-  const handleModelChange = (event) => {
-    setCar((car) => ({ ...car, model: event.target.value }));
+  const handleRemoveFood = (index) => {
+    setFoods(foods.filter((_, i) => i !== index));
   };
 
   return (
     <div>
-      <p>
-        Your favorite car is: {car.year} {car.make} {car.model}
-      </p>
-      <input onChange={handleYearChange} type="number" value={car.year} />
-      <br />
-      <input onChange={handleMakeChange} type="text" value={car.make} />
-      <br />
-      <input onChange={handleModelChange} type="text" value={car.model} />
-      <br />
+      <h2>List of food</h2>
+      <ul>
+        {foods.map((food, index) => (
+          <li onClick={() => handleRemoveFood(index)} key={index}>
+            {food}
+          </li>
+        ))}
+      </ul>
+      <input type="text" id="foodInput" placeholder="Enter Food Name" />
+      <button onClick={handleAddFood}>Add Food</button>
     </div>
   );
 };
