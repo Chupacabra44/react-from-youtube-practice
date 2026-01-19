@@ -1,14 +1,10 @@
-import Header from "./Header";
-import Footer from "./Footer";
-import Food from "./Food";
+import Card from "./Card";
 
 const App = () => {
   return (
-    <>
-      <Header />
-      <Food />
-      <Footer />
-    </>
+    <div>
+      <Card />
+    </div>
   );
 };
 
