@@ -1,9 +1,9 @@
-import Card from "./Card";
+import ColorPicker from "./ColorPicker";
 
 const App = () => {
   return (
     <div>
-      <Card />
+      <ColorPicker />
     </div>
   );
 };
