@@ -1,9 +1,9 @@
-import ColorPicker from "./ColorPicker";
+import MyComponent from "./MyComponent";
 
 const App = () => {
   return (
     <div>
-      <ColorPicker />
+      <MyComponent />
     </div>
   );
 };
