@@ -1,9 +1,9 @@
-import DigitalClock from "./DigitalClock";
+import MyComponent from "./MyComponent";
 
 const App = () => {
   return (
     <div>
-      <DigitalClock />
+      <MyComponent />
     </div>
   );
 };
